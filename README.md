@@ -1,7 +1,7 @@
 # Woolworths-Sales-Dashboard
 An interactive dashboard that gives marketing and store-operations stakeholders one view of a retail loyalty program: Who the members are, How they earn and redeem points, and how much unredeemed points liability the program is carrying.
 
-<img width="1206" height="678" alt="Screenshot 2026-11-30 104943" src="https://github.com/user-attachments/assets/6756ee94-6fee-4789-a557-9804450bb448" />
+<img width="1211" height="681" alt="Screenshot 2026-11-30 114629" src="https://github.com/user-attachments/assets/9716bf2f-937d-4a8a-a394-07d7d315f16d" />
 
 ## Business Problem
 Loyalty programs only pay back if members earn and redeem points. The questions this dashboard answers:
