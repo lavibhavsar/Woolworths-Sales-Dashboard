@@ -1,5 +1,5 @@
 # Woolworths-Sales-Dashboard
-An interactive dashboard that gives marketing and store-operations stakeholders one view of a retail loyalty program: Who the members are, How they earn and redeem points, and how much unredeemed points liability the program is carrying.
+This project is a Power BI report built for marketing and store-operations stakeholders of a retail loyalty program. It models customers and transactions in a relational data model and tracks member growth, points earned and redeemed, redemption rate, outstanding points liability and store performance. To make the report easy to explore without Power BI, I also built a single-file interactive HTML version of the dashboard that anyone can open in a browser.
 
 <img width="1211" height="681" alt="Screenshot 2026-11-30 114629" src="https://github.com/user-attachments/assets/9716bf2f-937d-4a8a-a394-07d7d315f16d" />
 
